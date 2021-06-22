@@ -1,4 +1,4 @@
-## Wrappers
+## 💌 Wrappers
 If you want to quickly get up and running with your application then feel free to use our wrappers.
 * [Official Java Wrapper](https://github.com/ShindouMihou/Rose-Java-Driver) - the official Java wrapper which is written by me, it is constantly up to date that ensures the wrapper is always using the best of the database.
 
