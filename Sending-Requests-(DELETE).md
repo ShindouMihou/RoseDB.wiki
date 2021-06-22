@@ -1,7 +1,8 @@
 ## ✏️ Delete Request
 You can use the Queria format:
 ```
-database.collection.delete(identifier, {"unique":"Unique value for callbacks, this is optional. This will also not be added to the value, don't worry."})
+database.collection.delete(identifier, {"unique":"Unique value for callbacks, 
+this is optional. This will also not be added to the value, don't worry."})
 ```
 
 If you don't need the unique value for callbacks, feel free to use below:
