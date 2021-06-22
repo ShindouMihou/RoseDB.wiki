@@ -1,8 +1,8 @@
 ![RoseDB](https://camo.githubusercontent.com/f9e5cb12fde81e42931e3ba257867f5f9b9c3c330542540acc1a3d350fec89e7/68747470733a2f2f63646e2e6d69686f752e70772f726f736564622e706e67)
 
 ## ❤️ What is RoseDB?
-RoseDB is a simple, NoSQL database written completely in Java that aims to be as simple as possible for both the host and the client. It runs with as 
-little dependencies **as possible** and also has a small file size.
+RoseDB is a simple, NoSQL database that is written completely in Java containing the most basic functions that is needed for a database.
+This project was initially created as a random project for me (a shower thought) but has evolved into a learning experience for me.
 
 ## ✨ What is the purpose/goal of the application?
 My primary goal/aim of this project is not to create the best database but a simple database that can get you up and running in literal mere seconds
