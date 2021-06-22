@@ -2,8 +2,7 @@
 Configuration of RoseDB is straightforward, here is an example of a configuration file (it is on `JSON` format).
 |            FIELD           	|   TYPE  	|                                                        DESCRIPTION                                                        	|        DEFAULT VALUE        	|
 |:--------------------------:	|:-------:	|:-------------------------------------------------------------------------------------------------------------------------:	|:---------------------------:	|
-|        Authorization       	|  string 	|                          The authorization to use to validate incoming connections and requests.                          	|       A random string.      	|
-|            Cores           	| integer 	|                                      The number of cores the application should use.                                      	|              1              	|
+|            cores           	| integer 	|                                      The number of cores the application should use.                                      	|              1              	|
 | maxTextMessageBufferSizeMB 	| integer 	|                          The maximum message buffer size for each message (request) received (MB)                         	|              5              	|
 |    maxTextMessageSizeMB    	| integer 	|                                  The maximum text (message/request) size to receive (MB)                                  	|              5              	|
 |            port            	| integer 	|                                              The port that RoseDB should use.                                             	|             5995            	|
